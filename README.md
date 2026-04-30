@@ -698,7 +698,7 @@ See `Sahayak_AI_MakeCom_VAPI_Setup_Guide.pdf` for step-by-step configuration.
 
 ## License
 
-This project is submitted for the AMD Slingshot Hackathon 2025 under educational/research use.
+This project is submitted for the KLE Hackathon 2026 under educational/research use.
 
 Clinical guidance is based on ICMR (Indian Council of Medical Research) publicly available guidelines. This software is **not a substitute for professional medical advice**.
 
